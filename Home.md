@@ -18,18 +18,18 @@ The tasks are divided in three sections:
 
 **Section 2: Robot Operating System (ROS) Lab**
 
-- [Introduction to Jackal in Gazebo simulator](https://github.com/ori-systems/work_experience/wiki/introduction-to-jackal-in-gazebo-simulator)
+- [Introduction to Jackal in Gazebo simulator](https://github.com/damarquezg/roslab/wiki/introduction-to-jackal-in-gazebo-simulator)
 
-- [Jackal Navigation in Gazebo](https://github.com/ori-systems/work_experience/wiki/navigate-jackal-in-gazebo)
+- [Jackal Navigation in Gazebo](https://github.com/damarquezg/roslab/wiki/navigate-jackal-in-gazebo)
 
 <br>
 
 **Section 3: Working with the real robots**
 
-- [Working with the real robots](https://github.com/ori-systems/work_experience/wiki/working-with-the-real-robots)
+- [Working with the real robots](https://github.com/damarquezg/roslab/wiki/working-with-the-real-robots)
 
 <br>
 
 **Section 4: Object detection with YOLO**
 
-- [Detecting objects with YOLO](https://github.com/ori-systems/work_experience/wiki/detecting-objects-with-yolo)
+- [Detecting objects with YOLO](https://github.com/damarquezg/roslab/wiki/detecting-objects-with-yolo)
