@@ -6,13 +6,13 @@ The tasks are divided in three sections:
 
 **Section 1: Python for robotics**
 
-- [Data types and variables](https://github.com/ori-systems/work_experience/wiki/data-types-and-variables)
+- [Data types and variables](https://github.com/damarquezg/roslab/wiki/data-types-and-variables)
 
-- [Input/Output methods](https://github.com/ori-systems/work_experience/wiki/input-output-methods)
+- [Input/Output methods](https://github.com/damarquezg/roslab/wiki/input-output-methods)
 
-- [Conditional statements and loops](https://github.com/ori-systems/work_experience/wiki/conditional-statements-and-loops)
+- [Conditional statements and loops](https://github.com/damarquezg/roslab/wiki/conditional-statements-and-loops)
 
-- [Methods](https://github.com/ori-systems/work_experience/wiki/methods)
+- [Methods](https://github.com/damarquezg/roslab/wiki/methods)
 
 <br>
 
