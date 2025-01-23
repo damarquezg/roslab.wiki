@@ -1,4 +1,4 @@
-Welcome to the work_experience wiki!
+Welcome to the wiki!
 
 <br>
 
