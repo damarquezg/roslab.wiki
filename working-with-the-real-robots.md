@@ -14,8 +14,6 @@ _Password_: syntheticfastorange
 
 **Connect to the robot**
 
-Jackal IP Addresses
-https://wiki.oxfordrobots.com/pages/viewpage.action?pageId=321945607
 ```sh
 ssh ori@<MVC_robot_ip_addres>
 Password: bl0ckmaniawa$p
