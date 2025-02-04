@@ -2,7 +2,6 @@ Welcome to the wiki!
 
 <br>
 
-The tasks are divided in three sections:
 
 **Section 1: Python for robotics**
 
