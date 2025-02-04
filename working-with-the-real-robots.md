@@ -43,11 +43,20 @@ apt-get install -y \
 
 ## 3. Clone the Package
 
-Clone the necessary package repository using the following command:
+Clone the necessary package repository from [https://github.com/damarquezg/autoinspect_jackal_companion_ws](https://github.com/damarquezg/autoinspect_jackal_companion_ws):
 
+### Clone using HTTPS:
+```bash
+git clone https://github.com/damarquezg/autoinspect_jackal_companion_ws.git
+```
+
+### Clone using SSH:
 ```bash
 git clone git@github.com:damarquezg/autoinspect_jackal_companion_ws.git
 ```
+
+### Download ZIP file (alternative):
+You can also download the repository as a ZIP file from the [https://github.com/damarquezg/autoinspect_jackal_companion_ws](https://github.com/damarquezg/autoinspect_jackal_companion_ws) and extract it manually.
 
 ## 4. Build the Workspace and Source It
 
@@ -120,5 +129,6 @@ rosrun procman_ros sheriff -l src/autoinspect_jackal/autoinspect_jackal_bringup/
 ```
 
 This completes the setup and operation process for the Jackal robot using Ubuntu and ROS Noetic.
+
 
 ## Have fun!
