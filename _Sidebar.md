@@ -30,9 +30,6 @@
   <details> <summary> Working with the real robots</summary>
 
   - [Working with the real robots](https://github.com/damarquezg/roslab/wiki/working-with-the-real-robots)
-    - [Prerequisite](https://github.com/damarquezg/roslab/wiki/working-with-the-real-robots#prerequisite)
-    - [Launching the lidar](https://github.com/damarquezg/roslab/wiki/working-with-the-real-robots#launching-the-lidar)
-    - [Basic Mapping](https://github.com/damarquezg/roslab/wiki/working-with-the-real-robots#basic-mapping)
   </details>
 
 - **Section 4: Detecting objects with Yolo**
